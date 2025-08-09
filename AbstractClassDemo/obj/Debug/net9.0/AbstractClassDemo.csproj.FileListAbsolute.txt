@@ -1,0 +1,14 @@
+/Users/mba/Desktop/dcit318-assignment2-11352955/AbstractClassDemo/bin/Debug/net9.0/AbstractClassDemo
+/Users/mba/Desktop/dcit318-assignment2-11352955/AbstractClassDemo/bin/Debug/net9.0/AbstractClassDemo.deps.json
+/Users/mba/Desktop/dcit318-assignment2-11352955/AbstractClassDemo/bin/Debug/net9.0/AbstractClassDemo.runtimeconfig.json
+/Users/mba/Desktop/dcit318-assignment2-11352955/AbstractClassDemo/bin/Debug/net9.0/AbstractClassDemo.dll
+/Users/mba/Desktop/dcit318-assignment2-11352955/AbstractClassDemo/bin/Debug/net9.0/AbstractClassDemo.pdb
+/Users/mba/Desktop/dcit318-assignment2-11352955/AbstractClassDemo/obj/Debug/net9.0/AbstractClassDemo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mba/Desktop/dcit318-assignment2-11352955/AbstractClassDemo/obj/Debug/net9.0/AbstractClassDemo.AssemblyInfoInputs.cache
+/Users/mba/Desktop/dcit318-assignment2-11352955/AbstractClassDemo/obj/Debug/net9.0/AbstractClassDemo.AssemblyInfo.cs
+/Users/mba/Desktop/dcit318-assignment2-11352955/AbstractClassDemo/obj/Debug/net9.0/AbstractClassDemo.csproj.CoreCompileInputs.cache
+/Users/mba/Desktop/dcit318-assignment2-11352955/AbstractClassDemo/obj/Debug/net9.0/AbstractClassDemo.dll
+/Users/mba/Desktop/dcit318-assignment2-11352955/AbstractClassDemo/obj/Debug/net9.0/refint/AbstractClassDemo.dll
+/Users/mba/Desktop/dcit318-assignment2-11352955/AbstractClassDemo/obj/Debug/net9.0/AbstractClassDemo.pdb
+/Users/mba/Desktop/dcit318-assignment2-11352955/AbstractClassDemo/obj/Debug/net9.0/AbstractClassDemo.genruntimeconfig.cache
+/Users/mba/Desktop/dcit318-assignment2-11352955/AbstractClassDemo/obj/Debug/net9.0/ref/AbstractClassDemo.dll
