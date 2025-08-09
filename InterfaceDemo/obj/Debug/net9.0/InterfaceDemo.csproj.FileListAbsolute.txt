@@ -1,0 +1,14 @@
+/Users/mba/Desktop/dcit318-assignment2-11352955/InterfaceDemo/bin/Debug/net9.0/InterfaceDemo
+/Users/mba/Desktop/dcit318-assignment2-11352955/InterfaceDemo/bin/Debug/net9.0/InterfaceDemo.deps.json
+/Users/mba/Desktop/dcit318-assignment2-11352955/InterfaceDemo/bin/Debug/net9.0/InterfaceDemo.runtimeconfig.json
+/Users/mba/Desktop/dcit318-assignment2-11352955/InterfaceDemo/bin/Debug/net9.0/InterfaceDemo.dll
+/Users/mba/Desktop/dcit318-assignment2-11352955/InterfaceDemo/bin/Debug/net9.0/InterfaceDemo.pdb
+/Users/mba/Desktop/dcit318-assignment2-11352955/InterfaceDemo/obj/Debug/net9.0/InterfaceDemo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mba/Desktop/dcit318-assignment2-11352955/InterfaceDemo/obj/Debug/net9.0/InterfaceDemo.AssemblyInfoInputs.cache
+/Users/mba/Desktop/dcit318-assignment2-11352955/InterfaceDemo/obj/Debug/net9.0/InterfaceDemo.AssemblyInfo.cs
+/Users/mba/Desktop/dcit318-assignment2-11352955/InterfaceDemo/obj/Debug/net9.0/InterfaceDemo.csproj.CoreCompileInputs.cache
+/Users/mba/Desktop/dcit318-assignment2-11352955/InterfaceDemo/obj/Debug/net9.0/InterfaceDemo.dll
+/Users/mba/Desktop/dcit318-assignment2-11352955/InterfaceDemo/obj/Debug/net9.0/refint/InterfaceDemo.dll
+/Users/mba/Desktop/dcit318-assignment2-11352955/InterfaceDemo/obj/Debug/net9.0/InterfaceDemo.pdb
+/Users/mba/Desktop/dcit318-assignment2-11352955/InterfaceDemo/obj/Debug/net9.0/InterfaceDemo.genruntimeconfig.cache
+/Users/mba/Desktop/dcit318-assignment2-11352955/InterfaceDemo/obj/Debug/net9.0/ref/InterfaceDemo.dll
