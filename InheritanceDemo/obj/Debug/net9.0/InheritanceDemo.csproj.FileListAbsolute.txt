@@ -1,0 +1,14 @@
+/Users/mba/Desktop/dcit318-assignment2-11352955/InheritanceDemo/bin/Debug/net9.0/InheritanceDemo
+/Users/mba/Desktop/dcit318-assignment2-11352955/InheritanceDemo/bin/Debug/net9.0/InheritanceDemo.deps.json
+/Users/mba/Desktop/dcit318-assignment2-11352955/InheritanceDemo/bin/Debug/net9.0/InheritanceDemo.runtimeconfig.json
+/Users/mba/Desktop/dcit318-assignment2-11352955/InheritanceDemo/bin/Debug/net9.0/InheritanceDemo.dll
+/Users/mba/Desktop/dcit318-assignment2-11352955/InheritanceDemo/bin/Debug/net9.0/InheritanceDemo.pdb
+/Users/mba/Desktop/dcit318-assignment2-11352955/InheritanceDemo/obj/Debug/net9.0/InheritanceDemo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mba/Desktop/dcit318-assignment2-11352955/InheritanceDemo/obj/Debug/net9.0/InheritanceDemo.AssemblyInfoInputs.cache
+/Users/mba/Desktop/dcit318-assignment2-11352955/InheritanceDemo/obj/Debug/net9.0/InheritanceDemo.AssemblyInfo.cs
+/Users/mba/Desktop/dcit318-assignment2-11352955/InheritanceDemo/obj/Debug/net9.0/InheritanceDemo.csproj.CoreCompileInputs.cache
+/Users/mba/Desktop/dcit318-assignment2-11352955/InheritanceDemo/obj/Debug/net9.0/InheritanceDemo.dll
+/Users/mba/Desktop/dcit318-assignment2-11352955/InheritanceDemo/obj/Debug/net9.0/refint/InheritanceDemo.dll
+/Users/mba/Desktop/dcit318-assignment2-11352955/InheritanceDemo/obj/Debug/net9.0/InheritanceDemo.pdb
+/Users/mba/Desktop/dcit318-assignment2-11352955/InheritanceDemo/obj/Debug/net9.0/InheritanceDemo.genruntimeconfig.cache
+/Users/mba/Desktop/dcit318-assignment2-11352955/InheritanceDemo/obj/Debug/net9.0/ref/InheritanceDemo.dll
